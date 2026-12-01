@@ -3,13 +3,18 @@
     "date": "2026-12-01",
     "title": "Novidades do Dia 01/12/2026",
     "weekday": "terça-feira",
-    "count": 1,
+    "count": 2,
     "excerpt": "A professora Larissa revisa os três tópicos de ativo imobilizado mais cobrados no Exame de Suficiência, especialmente pela FGV: mensuração inicial pelo custo, depreciação pelo método linear e teste de recuperabilidade.",
     "videos": [
       {
         "id": "G_tiTLTr6U4",
         "title": "ATIVO IMOBILIZADO NO EXAME DE SUFICIÊNCIA 2026.3: O QUE ESTUDAR PARA SER APROVADO",
         "time": "10h00"
+      },
+      {
+        "id": "A4bm66VqPtU",
+        "title": "CVM MUDA ORIENTAÇÕES SOBRE DEMONSTRAÇÕES CONTÁBEIS",
+        "time": "18h00"
       }
     ]
   },
