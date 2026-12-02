@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-02",
+    "title": "Novidades do Dia 02/12/2026",
+    "weekday": "quarta-feira",
+    "count": 1,
+    "excerpt": "O vídeo revisa os pontos do CPC 25 que mais caem no Exame de Suficiência do CFC: como diferenciar provisão, passivo contingente e ativo contingente, como contabilizar e reverter uma provisão e quais tipos de obrigação a originam.",
+    "videos": [
+      {
+        "id": "oNqK2NIFtHE",
+        "title": "COMO CLASSIFICAR PROVISÃO OU PASSIVO CONTINGENTE NAS QUESTÕES DO EXAME CFC 2026.3",
+        "time": "10h30"
+      }
+    ]
+  },
+  {
     "date": "2026-12-01",
     "title": "Novidades do Dia 01/12/2026",
     "weekday": "terça-feira",
