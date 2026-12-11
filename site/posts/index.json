@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-11",
+    "title": "Novidades do Dia 11/12/2026",
+    "weekday": "sexta-feira",
+    "count": 1,
+    "excerpt": "a NFS-e no padrão nacional está sendo adaptada à reforma tributária em etapas, e o contador precisa mapear quem é obrigado e quando, além de parametrizar com antecedência os novos códigos (IBS/CBS, NBS, CST, cClassTrib, indicador de operação e código do Simples Nacional) para que os clientes consigam emitir corretamente a partir de janeiro de 2027.",
+    "videos": [
+      {
+        "id": "aZZNJyQMPrY",
+        "title": "QUEM PRECISA EMITIR NFS-E NACIONAL E QUAIS SÃO AS PRINCIPAIS MUDANÇAS?",
+        "time": "10h56"
+      }
+    ]
+  },
+  {
     "date": "2026-12-10",
     "title": "Novidades do Dia 10/12/2026",
     "weekday": "quinta-feira",
